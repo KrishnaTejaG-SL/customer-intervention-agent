@@ -1,0 +1,17 @@
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.15.0
+
+# Data processing
+openpyxl>=3.1.0
+python-dotenv>=1.0.0
+
+# Communication
+twilio>=8.0.0
+
+# Development and testing
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
